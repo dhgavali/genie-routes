@@ -1,0 +1,7 @@
+{
+  "name": "Wanderlust AI",
+  "description": "A modern, AI-powered travel planner using Google Maps Grounding to build perfect itineraries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
